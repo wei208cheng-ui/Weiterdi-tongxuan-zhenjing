@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">道原意象：溪水與反己</title>
+  <desc id="desc">清澈溪流穿過青苔石頭，岸邊一個小小身影靜坐，晨光與薄霧柔和。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF6E8"/><stop offset="55%" stop-color="#F0ECDC"/><stop offset="100%" stop-color="#DCE7D9"/></linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F5D8A6" stop-opacity=".8"/><stop offset="55%" stop-color="#F1D3A0" stop-opacity=".2"/><stop offset="100%" stop-color="#F1D3A0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6DEB2"/><stop offset="100%" stop-color="#E1AE70"/></linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C5D6C1"/><stop offset="100%" stop-color="#DDE8D7"/></linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8C1A3"/><stop offset="100%" stop-color="#8FAB8A"/></linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FAB88"/><stop offset="100%" stop-color="#5F7D62"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D8E8E1"/><stop offset="55%" stop-color="#A8C8BF"/><stop offset="100%" stop-color="#759A91"/></linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" seed="22" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer></filter>
+    <clipPath id="frame"><rect width="1200" height="900"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="900" fill="url(#sky)"/>
+    <circle cx="850" cy="210" r="310" fill="url(#sunGlow)"/>
+    <circle cx="850" cy="210" r="88" fill="url(#sun)" opacity=".82"/>
+    <g fill="#FFFDF5" opacity=".38" filter="url(#soft)"><ellipse cx="340" cy="250" rx="240" ry="20"/><ellipse cx="640" cy="330" rx="210" ry="15"/></g>
+    <path d="M-40 520 C110 468 210 500 320 458 C440 412 520 486 632 446 C746 406 842 490 960 446 C1064 406 1148 468 1240 432 L1240 700 L-40 700 Z" fill="url(#far)" opacity=".7"/>
+    <path d="M-40 580 C126 540 270 574 410 542 C550 510 686 566 822 534 C960 502 1082 560 1240 522 L1240 720 L-40 720 Z" fill="url(#mid)" opacity=".66"/>
+    <ellipse cx="520" cy="582" rx="500" ry="30" fill="#FFFDF6" opacity=".38" filter="url(#soft)"/>
+    <path d="M-40 650 C120 606 284 654 450 620 C620 586 780 660 940 620 C1074 588 1172 628 1240 606 L1240 920 L-40 920 Z" fill="url(#meadow)"/>
+    <!-- stream -->
+    <path d="M790 600 C706 636 742 688 660 724 C584 758 604 818 520 900 L788 900 C810 834 772 790 842 744 C916 696 872 650 946 608 Z" fill="url(#water)" opacity=".82"/>
+    <path d="M778 620 C718 650 738 696 666 730 C600 762 612 816 548 884" fill="none" stroke="#F9FCF7" stroke-width="5" opacity=".35" filter="url(#soft)"/>
+    <g stroke="#FFFFFF" fill="none" stroke-linecap="round" opacity=".25">
+      <path d="M700 682 C742 674 780 680 812 668" stroke-width="3"/>
+      <path d="M640 762 C690 752 736 760 780 746" stroke-width="2.6"/>
+      <path d="M620 836 C670 824 716 834 766 818" stroke-width="2.2"/>
+    </g>
+    <!-- stones -->
+    <g opacity=".85">
+      <path d="M700 642 C718 620 760 620 780 642 C760 656 720 656 700 642 Z" fill="#6E8A6E"/>
+      <path d="M842 716 C862 690 906 692 928 716 C906 730 864 730 842 716 Z" fill="#607C63"/>
+      <path d="M846 814 C864 790 902 790 922 814 C902 826 864 826 846 814 Z" fill="#55725A"/>
+    </g>
+    <!-- grassy bank left -->
+    <path d="M-40 628 C96 604 202 632 292 616 C376 602 438 624 486 656 C434 708 350 742 260 756 C150 772 54 744 -40 762 Z" fill="#6D8A6D" opacity=".85"/>
+    <path d="M-40 710 C90 684 176 720 270 700 C352 682 420 704 476 732 C388 776 278 792 160 768 C80 750 20 760 -40 772 Z" fill="#526F58" opacity=".9"/>
+    <!-- tiny figure -->
+    <g transform="translate(300 566)" opacity=".82">
+      <circle cx="0" cy="8" r="9" fill="#2C493B"/>
+      <path d="M-13 56 C-14 34 -7 20 1 18 C9 20 16 34 15 56 Z" fill="#2C493B"/>
+      <path d="M-15 56 C-23 58 -24 66 -16 66 C-8 66 0 66 9 66 C19 66 17 57 10 56 Z" fill="#2C493B"/>
+    </g>
+    <!-- reeds and flowers -->
+    <g stroke="#48664F" stroke-width="2.5" stroke-linecap="round" opacity=".45">
+      <path d="M170 850 C168 820 174 800 186 784"/><path d="M184 852 C186 828 196 812 208 802"/>
+      <path d="M1010 842 C1008 816 1014 798 1024 786"/><path d="M1026 846 C1028 826 1036 812 1048 802"/>
+    </g>
+    <g fill="#F8F3E5" opacity=".8"><circle cx="162" cy="778" r="4"/><circle cx="216" cy="834" r="3.4"/><circle cx="1002" cy="780" r="4"/><circle cx="1058" cy="826" r="3.4"/><circle cx="650" cy="842" r="3"/></g>
+    <rect width="1200" height="900" filter="url(#paper)" opacity=".1" style="mix-blend-mode:multiply"/>
+  </g>
+</svg>

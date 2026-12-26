@@ -3,7 +3,7 @@
 風格：療癒、自然、健康色彩。  
 整理：鄭煒達
 
-網站：[首頁](index.html)｜[第一章 有物混成](chapters/01-youwu-huncheng.html)｜[第二章 大丈夫](chapters/02-dazhangfu.html)｜[第三章 虛平清靜](chapters/03-xuping-qingjing.html)｜[第四章 真人](chapters/04-zhenren.html)｜[第五章 孔子問道](chapters/05-kongzi-wendao.html)｜[第六章 人生而靜](chapters/06-rensheng-erjing.html)
+網站：[首頁](index.html)｜[第一章 有物混成](chapters/01-youwu-huncheng.html)｜[第二章 大丈夫](chapters/02-dazhangfu.html)｜[第三章 虛平清靜](chapters/03-xuping-qingjing.html)｜[第四章 真人](chapters/04-zhenren.html)｜[第五章 孔子問道](chapters/05-kongzi-wendao.html)｜[第六章 人生而靜](chapters/06-rensheng-erjing.html)｜[第七章 遺物反己](chapters/07-yiwu-fanji.html)｜[第八章 水為道](chapters/08-shui-weidao.html)｜[第九章 柔弱以靜](chapters/09-rouruo-yijing.html)｜[第十章 機械之心](chapters/10-jixie-zhixin.html)
 
 ---
 
@@ -304,6 +304,198 @@ A low wooden table by a window, a plain white tea cup and a single thin branch o
 
 ```text
 霓虹色、螢光色、高飽和、強烈對比、雜亂、城市、文字、水印、人物、現代電子產品、過度銳化。
+```
+
+---
+
+## 第七章｜遺物反己
+
+### 1. 主視覺「溪水與苔石」（16:9）
+
+用途：章節主視覺。讓溪水佔畫面大部分，石頭只點綴。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩山水，清澈見底的溪水穿過長滿青苔的石頭，溪邊有蕨類與小白花，清晨柔和的光線，水面有細微漣漪，遠處是淡霧中的青綠山谷，宣紙紋理，鼠尾草綠、霧藍、米白與暖金光，大量留白，寧靜、自然、健康色彩，電影感寬幅構圖，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor landscape, a clear stream flowing over moss-covered stones, ferns and small white flowers along the bank, soft morning light, delicate ripples on the water, distant green hills in light mist, rice-paper texture, sage green, mist blue, cream and warm golden light, generous negative space, serene, natural, healthy colors, cinematic wide composition, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、暴風雨、湍急、雜亂、文字、水印、人物、扭曲的石頭、過度銳化、HDR。
+```
+
+### 2. 章節意象「反己」（4:5）
+
+用途：社群金句卡底圖。對應「唯聖人能遺物反己」。
+
+**中文提示詞**
+
+```text
+一個穿米白寬鬆衣裳的小小人影，背對鏡頭坐在溪邊的石頭上，溪水清澈，周圍是青苔、蕨類與野花，晨霧輕輕，光線柔和，宣紙紋理，鼠尾草綠、霧藍、米白與暖金光，療癒、自然、健康色彩，直幅構圖上方留白，無文字、無水印。
+```
+
+**English prompt**
+
+```text
+A small figure in loose cream linen seen from behind, sitting on a stone by a clear stream, moss, ferns and wildflowers around, light morning mist, soft light, rice-paper texture, sage green, mist blue, cream and warm golden light, healing, natural, healthy colors, vertical composition with calm negative space at the top, no text, no watermark.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、文字、水印、清晰臉部、擁擠、城市、塑膠感、過度銳化。
+```
+
+---
+
+## 第八章｜水為道
+
+### 1. 主視覺「山間流水」（16:9）
+
+用途：章節主視覺。水的流動要連續，不要斷裂。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩山水，山間一道柔和的瀑布與溪流，水流從長滿青苔的岩石間繼續往下，水霧在晨光中散開，遠處是淡霧青山，岸邊有松樹與蕨類，宣紙紋理，鼠尾草綠、霧藍、米白與暖金光，寧靜、自然、健康色彩，大量留白，電影感寬幅構圖，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor landscape, a gentle waterfall and stream flowing down through moss-covered rocks, water mist dispersing in morning light, distant misty green mountains, pine trees and ferns on the banks, rice-paper texture, sage green, mist blue, cream and warm golden light, serene, natural, healthy colors, generous negative space, cinematic wide composition, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、洪水、暴風雨、黑暗、文字、水印、人物、扭曲的水流、過度銳化、HDR。
+```
+
+### 2. 章節意象「一滴穿石」（4:5）
+
+用途：社群金句卡底圖。對應「天下之至柔，馳騁天下之至堅」。
+
+**中文提示詞**
+
+```text
+特寫一滴水落在圓潤的石頭上，水花細小，石面有細微凹痕，周圍是青苔，晨光柔和，背景是淡霧色的青綠山林，宣紙紋理，鼠尾草綠、霧藍、米白與暖金光，療癒、自然、健康色彩，直幅構圖上方留白，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+Close-up of a single drop of water falling onto a smooth stone, tiny splash, subtle hollow on the stone, moss around, soft morning light, pale misty green mountains in the background, rice-paper texture, sage green, mist blue, cream and warm golden light, healing, natural, healthy colors, vertical composition with calm negative space at the top, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、文字、水印、人物、手、塑膠感、過度銳化、HDR。
+```
+
+---
+
+## 第九章｜柔弱以靜
+
+### 1. 主視覺「柳與風」（16:9）
+
+用途：章節主視覺。對應「柔弱以靜，安徐以定」。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩風景，一枝柔軟的柳枝垂向安靜水面，微風吹過，柳葉輕輕擺動，水面有細小漣漪，遠處是淡霧青山與一輪柔和的太陽，宣紙紋理，鼠尾草綠、霧藍、米白與暖金光，大量留白，寧靜、自然、健康色彩，電影感寬幅構圖，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor landscape, a soft willow branch hanging over a still lake, a light breeze moving the leaves, tiny ripples on the water, distant misty green mountains and a soft sun, rice-paper texture, sage green, mist blue, cream and warm golden light, generous negative space, serene, natural, healthy colors, cinematic wide composition, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、暴風雨、折斷的樹枝、雜亂、文字、水印、人物、過度銳化、HDR。
+```
+
+### 2. 章節意象「柔韌」（4:5）
+
+用途：社群金句卡底圖。對應「柔弱者生之幹也」。
+
+**中文提示詞**
+
+```text
+特寫一枝柔軟的蘆葦在風中彎曲，卻沒有折斷，背景是模糊的淡霧水岸，晨光柔和，宣紙紋理，鼠尾草綠、米白與暖金光，療癒、自然、健康色彩，直幅構圖上方留白，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+Close-up of a soft reed bending in the wind but not breaking, blurred misty waterside background, gentle morning light, rice-paper texture, sage green, cream and warm golden light, healing, natural, healthy colors, vertical composition with calm negative space at the top, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、折斷、雜亂、文字、水印、人物、塑膠感、過度銳化。
+```
+
+---
+
+## 第十章｜機械之心
+
+### 1. 主視覺「石井與田」（16:9）
+
+用途：章節主視覺。對應「鑿井而飲，耕田而食」。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩風景，晨光中的簡素村落，一口石井，井邊有木桶，遠處是整齊的田畦與淡霧青山，一間茅屋，幾棵樹，一個極小的孩童身影站在井邊，宣紙紋理，鼠尾草綠、米白與暖金光，大量留白，寧靜、自然、健康色彩，電影感寬幅構圖，無文字、無水印。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor landscape, a simple village at dawn, a stone well with a wooden bucket, neat fields and misty green mountains in the distance, a thatched hut, a few trees, a very small child standing by the well, rice-paper texture, sage green, cream and warm golden light, generous negative space, serene, natural, healthy colors, cinematic wide composition, no text, no watermark.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、現代城市、機械、擁擠、文字、水印、巨大的人物、扭曲的建築、過度銳化、HDR。
+```
+
+### 2. 章節意象「未雕之樸」（4:5）
+
+用途：社群金句卡底圖。對應「作始者樸也」。
+
+**中文提示詞**
+
+```text
+一段未雕琢的原木放在簡單的木桌上，木紋清晰，旁邊有一把舊木刨與一杯清茶，窗外是淡霧中的田野，晨光柔和，宣紙紋理，鼠尾草綠、米白、暖赭與暖金光，侘寂、寧靜、療癒、自然、健康色彩，直幅構圖上方留白，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+A piece of uncarved wood resting on a simple wooden table, visible grain, an old hand plane and a cup of tea beside it, misty fields outside the window, soft morning light, rice-paper texture, sage green, cream, warm ochre and golden light, wabi-sabi, serene, healing, natural, healthy colors, vertical composition with calm negative space at the top, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、雜亂、現代機械、文字、水印、人物、塑膠感、過度銳化。
 ```
 
 ---

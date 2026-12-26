@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">道原意象：石井與童蒙</title>
+  <desc id="desc">晨光中的簡素村落，一口石井與木桶，遠處田畦與青山，一個小小的孩童站在井邊。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF6E8"/><stop offset="55%" stop-color="#F0ECDB"/><stop offset="100%" stop-color="#DCE8D9"/></linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F5D8A6" stop-opacity=".8"/><stop offset="55%" stop-color="#F1D3A0" stop-opacity=".2"/><stop offset="100%" stop-color="#F1D3A0" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6DEB2"/><stop offset="100%" stop-color="#E1AE70"/></linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C8D9C4"/><stop offset="100%" stop-color="#DFE9DB"/></linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8CBAE"/><stop offset="50%" stop-color="#91AD88"/><stop offset="100%" stop-color="#638066"/></linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B9A06F"/><stop offset="100%" stop-color="#7F6847"/></linearGradient>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4EBD8"/><stop offset="100%" stop-color="#D8CBB1"/></linearGradient>
+    <linearGradient id="well" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C9B82"/><stop offset="100%" stop-color="#626B57"/></linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="15"/></filter>
+    <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" seed="34" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer></filter>
+    <clipPath id="frame"><rect width="1200" height="900"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="900" fill="url(#sky)"/>
+    <circle cx="860" cy="196" r="300" fill="url(#sunGlow)"/>
+    <circle cx="860" cy="196" r="84" fill="url(#sun)" opacity=".8"/>
+    <g fill="#FFFDF5" opacity=".4" filter="url(#soft)"><ellipse cx="320" cy="245" rx="250" ry="20"/><ellipse cx="650" cy="330" rx="210" ry="14"/></g>
+    <path d="M-40 500 C110 450 220 486 340 444 C460 402 562 480 688 442 C808 406 908 482 1026 444 C1112 416 1184 448 1240 430 L1240 620 L-40 620 Z" fill="url(#far)" opacity=".72"/>
+    <path d="M-40 548 C130 512 292 544 452 512 C614 480 752 548 912 514 C1042 486 1146 520 1240 496 L1240 650 L-40 650 Z" fill="#AEC5A7" opacity=".65"/>
+    <ellipse cx="600" cy="584" rx="600" ry="28" fill="#FFFDF6" opacity=".35" filter="url(#soft)"/>
+    <!-- fields -->
+    <path d="M-40 600 C160 566 320 618 500 588 C684 558 836 628 1012 592 C1100 574 1172 592 1240 570 L1240 920 L-40 920 Z" fill="url(#field)"/>
+    <g fill="none" stroke="#DDE8D0" stroke-width="4" opacity=".25"><path d="M-40 654 C160 620 330 672 510 638 C690 604 850 676 1030 640 C1114 624 1180 640 1240 622"/><path d="M-40 720 C160 684 330 738 510 704 C690 670 850 742 1030 706 C1114 690 1180 704 1240 688"/><path d="M-40 792 C160 756 330 810 510 776 C690 742 850 814 1030 778 C1114 762 1180 776 1240 760"/></g>
+    <g stroke="#4E6B51" stroke-width="3" stroke-linecap="round" opacity=".25"><path d="M100 680 C240 660 360 692 500 672"/><path d="M620 740 C760 720 880 752 1020 732"/><path d="M200 812 C340 792 460 824 600 804"/></g>
+    <!-- thatched hut -->
+    <g transform="translate(140 358)">
+      <ellipse cx="150" cy="330" rx="200" ry="30" fill="#3F5A45" opacity=".16"/>
+      <path d="M20 250 L20 180 L270 180 L270 250 Z" fill="url(#wall)"/>
+      <path d="M-20 190 L145 80 L310 190 L280 214 L145 128 L10 214 Z" fill="url(#roof)"/>
+      <path d="M55 250 L55 220 L105 220 L105 250 Z" fill="#6B5A42"/>
+      <path d="M196 250 L196 200 L238 200 L238 250 Z" fill="#8C7758"/>
+      <path d="M20 250 L270 250" stroke="#6B5A42" stroke-width="4"/>
+      <g stroke="#9B8259" stroke-width="2" opacity=".45"><path d="M44 110 L62 176"/><path d="M90 84 L104 162"/><path d="M140 70 L140 160"/><path d="M190 84 L182 162"/><path d="M236 110 L224 176"/></g>
+    </g>
+    <!-- tree right -->
+    <g opacity=".86">
+      <path d="M1064 760 C1062 678 1068 600 1080 526" fill="none" stroke="#5A6846" stroke-width="18" stroke-linecap="round"/>
+      <path d="M1080 594 C1044 558 1014 542 978 536 M1080 574 C1116 542 1148 526 1182 520" fill="none" stroke="#5A6846" stroke-width="9" stroke-linecap="round"/>
+      <g fill="#7E9B6B"><ellipse cx="972" cy="528" rx="62" ry="28" transform="rotate(12 972 528)"/><ellipse cx="1110" cy="512" rx="72" ry="30" transform="rotate(-10 1110 512)"/><ellipse cx="1180" cy="512" rx="48" ry="22" transform="rotate(-12 1180 512)"/><ellipse cx="1080" cy="480" rx="64" ry="28"/></g>
+    </g>
+    <!-- stone well -->
+    <g transform="translate(690 540)">
+      <ellipse cx="0" cy="180" rx="150" ry="28" fill="#3F5A45" opacity=".18"/>
+      <path d="M-96 100 L-96 164 C-96 182 96 182 96 164 L96 100 Z" fill="url(#well)"/>
+      <ellipse cx="0" cy="100" rx="96" ry="30" fill="#B5B29A"/>
+      <ellipse cx="0" cy="102" rx="74" ry="20" fill="#294A3D"/>
+      <ellipse cx="0" cy="104" rx="62" ry="14" fill="#3D6253"/>
+      <path d="M-96 132 C-66 152 66 152 96 132" fill="none" stroke="#CBC6AC" stroke-width="4" opacity=".3"/>
+      <!-- wooden frame -->
+      <path d="M-86 96 L-86 12 M86 96 L86 12" stroke="#6B563C" stroke-width="9" stroke-linecap="round"/>
+      <path d="M-96 24 C-60 -2 60 -2 96 24" fill="none" stroke="#6B563C" stroke-width="9" stroke-linecap="round"/>
+      <path d="M-86 30 L86 30" stroke="#6B563C" stroke-width="5"/>
+      <path d="M0 34 L0 70" stroke="#8E7655" stroke-width="4"/>
+      <path d="M-20 76 C-16 96 16 96 20 76 Z" fill="#9D845F"/>
+    </g>
+    <!-- child -->
+    <g transform="translate(520 584)" opacity=".86">
+      <circle cx="0" cy="0" r="11" fill="#3B5442"/>
+      <path d="M-9 16 C-14 30 -14 46 -12 58 L12 58 C14 44 14 30 9 16 Z" fill="#3B5442"/>
+      <path d="M-12 58 L-18 78 M12 58 L18 78" stroke="#3B5442" stroke-width="8" stroke-linecap="round"/>
+      <path d="M-21 34 C-34 40 -38 52 -30 58" fill="none" stroke="#3B5442" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-20 34 C-30 36 -34 44 -34 52" fill="none" stroke="#3B5442" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <!-- path -->
+    <path d="M560 760 C620 724 650 706 690 690 C746 668 800 660 862 648" fill="none" stroke="#E8D9BC" stroke-width="34" opacity=".28" stroke-linecap="round"/>
+    <!-- foreground flowers/grass -->
+    <g stroke="#48664F" stroke-width="2.5" stroke-linecap="round" opacity=".36"><path d="M180 884 C178 852 184 832 196 816"/><path d="M196 888 C198 862 208 846 220 836"/><path d="M980 884 C978 854 984 834 994 818"/></g>
+    <g fill="#F8F3E5" opacity=".8"><circle cx="172" cy="808" r="4"/><circle cx="228" cy="878" r="3.4"/><circle cx="972" cy="808" r="4"/><circle cx="1040" cy="872" r="3"/></g>
+    <rect width="1200" height="900" filter="url(#paper)" opacity=".1" style="mix-blend-mode:multiply"/>
+  </g>
+</svg>
