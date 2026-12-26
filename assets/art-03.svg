@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">道原意象：靜水如鏡，空亭與陶碗</title>
+  <desc id="desc">清晨的湖面平靜如鏡，遠山與空亭倒映在水中，前景一只盛水的陶碗，旁邊有蘆葦與石頭。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF6E8"/>
+      <stop offset="52%" stop-color="#F0ECDB"/>
+      <stop offset="100%" stop-color="#DCE7DA"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#F5D9A8" stop-opacity=".8"/>
+      <stop offset="55%" stop-color="#F1D4A2" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#F1D4A2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5D9A8"/>
+      <stop offset="100%" stop-color="#DFAB6B"/>
+    </linearGradient>
+    <linearGradient id="mountainFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C6D9C7"/>
+      <stop offset="100%" stop-color="#DFE8DA"/>
+    </linearGradient>
+    <linearGradient id="mountainMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A4BEA4"/>
+      <stop offset="100%" stop-color="#BED3BD"/>
+    </linearGradient>
+    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CFE2DC"/>
+      <stop offset="48%" stop-color="#B8D2CA"/>
+      <stop offset="100%" stop-color="#8AAEA4"/>
+    </linearGradient>
+    <linearGradient id="shore" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7D987C"/>
+      <stop offset="100%" stop-color="#4C6B55"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9B8261"/>
+      <stop offset="100%" stop-color="#5E4E38"/>
+    </linearGradient>
+    <radialGradient id="bowl" cx="42%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#FFFDF5"/>
+      <stop offset="60%" stop-color="#F0E7D3"/>
+      <stop offset="100%" stop-color="#CDBD9E"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="softSmall" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" seed="6" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".55"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="frame">
+      <rect width="1200" height="900"/>
+    </clipPath>
+
+    <!-- land above waterline, to be reused for reflection -->
+    <g id="land">
+      <path d="M-40 505 C90 450 170 470 252 420 C330 372 390 438 466 388 C548 334 618 430 700 388 C780 348 852 422 934 382 C1020 340 1112 414 1240 370 L1240 505 L-40 505 Z" fill="url(#mountainFar)" opacity=".82"/>
+      <path d="M-40 505 C104 466 200 490 298 452 C402 412 476 474 566 438 C666 398 744 478 844 438 C946 398 1062 472 1240 422 L1240 505 L-40 505 Z" fill="url(#mountainMid)" opacity=".8"/>
+      <path d="M322 447 C368 420 406 442 436 426 M760 445 C808 414 850 438 884 426" fill="none" stroke="#F7FAF2" stroke-width="3" opacity=".4"/>
+      <!-- open pavilion on a small island -->
+      <g transform="translate(812 356) scale(1.25)">
+        <ellipse cx="0" cy="84" rx="88" ry="12" fill="#728B6D" opacity=".72"/>
+        <path d="M-74 40 Q-38 10 0 8 Q38 10 74 40 L61 48 L-61 48 Z" fill="#52654F"/>
+        <path d="M-78 40 Q-66 44 -56 42 M78 40 Q66 44 56 42" fill="none" stroke="#52654F" stroke-width="3" stroke-linecap="round"/>
+        <path d="M0 8 L0 -3" stroke="#52654F" stroke-width="3" stroke-linecap="round"/>
+        <path d="M-62 48 L-62 84 M62 48 L62 84 M-44 48 L-44 84 M44 48 L44 84" stroke="#52654F" stroke-width="4" stroke-linecap="round"/>
+        <path d="M-65 84 L65 84" stroke="#52654F" stroke-width="4" stroke-linecap="round"/>
+        <path d="M-44 63 L44 63" stroke="#52654F" stroke-width="2.5" opacity=".8"/>
+      </g>
+    </g>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="900" fill="url(#sky)"/>
+    <circle cx="758" cy="238" r="330" fill="url(#sunGlow)"/>
+    <circle cx="758" cy="238" r="94" fill="url(#sun)" opacity=".78"/>
+
+    <!-- distant mist -->
+    <ellipse cx="390" cy="440" rx="360" ry="25" fill="#FFFDF6" opacity=".45" filter="url(#soft)"/>
+    <ellipse cx="880" cy="430" rx="310" ry="20" fill="#FFFDF6" opacity=".32" filter="url(#soft)"/>
+
+    <!-- landscape -->
+    <use href="#land"/>
+
+    <!-- lake -->
+    <path d="M-20 505 L1220 505 L1220 780 C1040 774 900 790 750 776 C580 760 460 786 310 770 C170 756 70 772 -20 760 Z" fill="url(#lake)" opacity=".9"/>
+
+    <!-- reflection -->
+    <g opacity=".17" filter="url(#softSmall)">
+      <use href="#land" transform="translate(0 1010) scale(1 -1)"/>
+    </g>
+    <!-- reflection lines -->
+    <g stroke="#F8FBF7" fill="none" stroke-linecap="round" opacity=".26">
+      <path d="M90 566 C210 562 310 570 430 564" stroke-width="3"/>
+      <path d="M610 604 C740 598 850 608 990 600" stroke-width="3"/>
+      <path d="M190 640 C300 634 400 644 512 638" stroke-width="2.4"/>
+      <path d="M650 690 C750 684 850 694 962 686" stroke-width="2.4"/>
+      <path d="M330 722 C410 716 500 724 590 718" stroke-width="2"/>
+    </g>
+    <g fill="#F7FAF4" opacity=".5">
+      <ellipse cx="810" cy="560" rx="48" ry="5"/>
+      <ellipse cx="840" cy="590" rx="30" ry="3"/>
+      <ellipse cx="778" cy="622" rx="25" ry="2.5"/>
+    </g>
+
+    <!-- low mist over water -->
+    <ellipse cx="520" cy="530" rx="450" ry="17" fill="#FFFDF6" opacity=".28" filter="url(#soft)"/>
+
+    <!-- foreground shore -->
+    <path d="M-30 780 C150 724 250 772 400 754 C560 734 660 798 820 766 C970 736 1100 790 1230 750 L1230 930 L-30 930 Z" fill="url(#shore)"/>
+    <path d="M100 820 C248 786 366 824 500 804" fill="none" stroke="#C2D4BD" stroke-width="3" opacity=".22"/>
+
+    <!-- stones -->
+    <g opacity=".75">
+      <path d="M690 826 C710 792 762 792 782 826 C760 842 710 842 690 826 Z" fill="#71846C"/>
+      <path d="M760 846 C778 820 820 822 838 846 C818 858 778 858 760 846 Z" fill="#627965"/>
+    </g>
+
+    <!-- reeds -->
+    <g stroke="#49664F" fill="none" stroke-linecap="round" opacity=".5">
+      <path d="M1042 860 C1040 810 1046 770 1062 734" stroke-width="3"/>
+      <path d="M1062 858 C1062 818 1072 780 1090 746" stroke-width="2.5"/>
+      <path d="M1094 860 C1096 824 1106 792 1124 764" stroke-width="2.5"/>
+      <path d="M1016 856 C1010 820 1016 792 1028 766" stroke-width="2"/>
+      <path d="M1054 754 C1068 742 1080 736 1094 730" stroke-width="2"/>
+      <path d="M1082 762 C1094 754 1106 750 1118 748" stroke-width="2"/>
+    </g>
+
+    <!-- willow branch from top right -->
+    <g opacity=".58" stroke-linecap="round">
+      <path d="M1240 88 C1082 104 992 148 912 230" fill="none" stroke="#72825F" stroke-width="6"/>
+      <path d="M1120 120 C1076 188 1064 252 1072 320" fill="none" stroke="#7B8B67" stroke-width="3"/>
+      <path d="M1030 154 C986 214 968 278 976 348" fill="none" stroke="#7B8B67" stroke-width="3"/>
+      <path d="M960 200 C910 250 886 306 884 370" fill="none" stroke="#7B8B67" stroke-width="2.6"/>
+    </g>
+    <g fill="#839B78" opacity=".52">
+      <ellipse cx="1075" cy="228" rx="10" ry="4" transform="rotate(-72 1075 228)"/>
+      <ellipse cx="1069" cy="278" rx="11" ry="4" transform="rotate(-76 1069 278)"/>
+      <ellipse cx="970" cy="258" rx="10" ry="4" transform="rotate(-70 970 258)"/>
+      <ellipse cx="888" cy="312" rx="10" ry="4" transform="rotate(-74 888 312)"/>
+    </g>
+
+    <!-- bowl on a low wooden stool -->
+    <g transform="translate(286 790)">
+      <path d="M-128 62 L128 62 L112 78 L-112 78 Z" fill="#4F4A38" opacity=".28"/>
+      <rect x="-88" y="36" width="176" height="14" rx="7" fill="#8A7658"/>
+      <path d="M-62 48 L-56 82 M62 48 L56 82" stroke="#6C5A40" stroke-width="7"/>
+      <ellipse cx="0" cy="31" rx="75" ry="17" fill="#D8CCB2"/>
+      <path d="M-74 15 C-68 38 -32 49 0 49 C32 49 68 38 74 15 Z" fill="url(#bowl)"/>
+      <ellipse cx="0" cy="15" rx="74" ry="16" fill="#E9DEC5"/>
+      <ellipse cx="0" cy="16" rx="62" ry="10" fill="#C7DCD6"/>
+      <ellipse cx="-15" cy="13" rx="35" ry="4" fill="#FFFFFF" opacity=".32"/>
+      <path d="M-63 17 C-55 31 -28 39 0 39 C28 39 55 31 63 17" fill="none" stroke="#B8A88A" stroke-width="1.4" opacity=".7"/>
+    </g>
+
+    <!-- a single leaf on the water -->
+    <g transform="translate(650 726) rotate(-16)">
+      <path d="M0 0 C22 -8 40 -3 54 10 C32 16 12 12 0 0 Z" fill="#D3A26B" opacity=".8"/>
+      <path d="M2 3 C20 4 34 6 48 10" fill="none" stroke="#A47646" stroke-width="1" opacity=".6"/>
+    </g>
+
+    <!-- birds -->
+    <g fill="none" stroke="#76876D" stroke-width="2.3" stroke-linecap="round" opacity=".45">
+      <path d="M430 188 C439 178 447 178 456 188 C465 178 473 178 482 188"/>
+      <path d="M510 226 C518 218 524 218 532 226 C540 218 546 218 554 226"/>
+      <path d="M360 244 C366 238 371 238 377 244 C383 238 388 238 394 244"/>
+    </g>
+
+    <ellipse cx="758" cy="260" rx="270" ry="200" fill="#F3D5A2" opacity=".08" filter="url(#soft)"/>
+
+    <rect width="1200" height="900" filter="url(#paper)" opacity=".1" style="mix-blend-mode:multiply"/>
+    <rect width="1200" height="900" fill="#F5EFDF" opacity=".03"/>
+  </g>
+</svg>

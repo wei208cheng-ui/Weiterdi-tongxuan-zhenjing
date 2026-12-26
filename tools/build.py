@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""Build the static pages from src/ bodies and shared site chrome.
+
+Usage: python3 tools/build.py
+"""
+from __future__ import annotations
+
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "src"
+GITHUB = "https://github.com/wei208cheng-ui/Weiterdi-tongxuan-zhenjing"
+
+PAGES = [
+    {
+        "out": "index.html",
+        "src": "index-body.html",
+        "title": "通玄真經・道原｜療癒讀本・鄭煒達整理",
+        "desc": "《通玄真經》卷一〈道原〉開篇三章：原文、白話、深讀、生活運用、修身養心與健康，並附療癒自然風格圖片提示詞。鄭煒達整理。",
+        "base": ".",
+        "body_class": "page-home",
+        "home_href": "index.html",
+        "chapters_href": "#chapters",
+        "prompts_href": "#visual",
+        "nav": "home",
+    },
+    {
+        "out": "chapters/01-youwu-huncheng.html",
+        "src": "chapters/01-body.html",
+        "title": "有物混成｜通玄真經・道原 第一章",
+        "desc": "〈道原〉第一章：道在天地之前，生成萬物而不佔有。原文、白話、深讀、生活運用、修身養心、健康與療癒風格圖片提示詞。",
+        "base": "..",
+        "body_class": "page-chapter",
+        "home_href": "../index.html",
+        "chapters_href": "../index.html#chapters",
+        "prompts_href": "#prompts",
+        "nav": "chapters",
+    },
+    {
+        "out": "chapters/02-dazhangfu.html",
+        "src": "chapters/02-body.html",
+        "title": "大丈夫｜通玄真經・道原 第二章",
+        "desc": "〈道原〉第二章：以天為蓋、以地為車，無為是不先物為。原文、白話、深讀、生活運用、修身養心與健康。",
+        "base": "..",
+        "body_class": "page-chapter",
+        "home_href": "../index.html",
+        "chapters_href": "../index.html#chapters",
+        "prompts_href": "#prompts",
+        "nav": "chapters",
+    },
+    {
+        "out": "chapters/03-xuping-qingjing.html",
+        "src": "chapters/03-body.html",
+        "title": "虛平清靜｜通玄真經・道原 第三章",
+        "desc": "〈道原〉第三章：虛者中無載，平者心無累；五藏寧、思慮平。原文、白話、深讀、生活運用與療癒風格圖片提示詞。",
+        "base": "..",
+        "body_class": "page-chapter",
+        "home_href": "../index.html",
+        "chapters_href": "../index.html#chapters",
+        "prompts_href": "#prompts",
+        "nav": "chapters",
+    },
+]
+
+
+def nav_link(href: str, label: str, *, current: bool = False, extra: str = "") -> str:
+    classes = []
+    if current:
+        classes.append("is-current")
+    class_attr = f' class="{" ".join(classes)}"' if classes else ""
+    aria = ' aria-current="page"' if current else ""
+    extra_attr = f" {extra}" if extra else ""
+    return f'<a href="{href}"{class_attr}{aria}{extra_attr}>{label}</a>'
+
+
+def header(page: dict) -> str:
+    home_current = page["nav"] == "home"
+    chapters_current = page["nav"] == "chapters"
+    return f"""<a class="skip-link" href="#main">跳到主要內容</a>
+<header class="site-header">
+  <div class="reading-progress" aria-hidden="true"><span data-reading-progress></span></div>
+  <div class="nav-wrap wrap">
+    <a class="brand" href="{page['home_href']}">
+      <span class="brand-mark" aria-hidden="true">道</span>
+      <span class="brand-text">
+        <strong>通玄真經</strong>
+        <small>道原・療癒讀本</small>
+      </span>
+    </a>
+    <nav class="nav-links" aria-label="主導覽">
+      {nav_link(page['home_href'], '首頁', current=home_current)}
+      {nav_link(page['chapters_href'], '三章', current=chapters_current, extra='data-mobile-hide')}
+      {nav_link(page['prompts_href'], '圖片提示詞')}
+      <a class="nav-github" href="{GITHUB}" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+</header>"""
+
+
+def footer(page: dict) -> str:
+    return f"""<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">道</span>
+      <div>
+        <strong>通玄真經・道原</strong>
+        <p>先把文言讀懂，再把日子過慢。</p>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h3>閱讀</h3>
+      <div class="footer-links">
+        <a href="{page['home_href']}">首頁</a>
+        <a href="{page['chapters_href']}">三章目錄</a>
+        <a href="{page['prompts_href']}">圖片提示詞</a>
+        <a href="{GITHUB}" target="_blank" rel="noopener noreferrer">GitHub 專案</a>
+      </div>
+    </div>
+    <div class="footer-col footer-meta">
+      <p class="author">整理：鄭煒達</p>
+      <p>原文：《通玄真經》卷一〈道原〉。白話、深讀、生活運用與圖片提示詞為學習整理。</p>
+      <p>本站為經典閱讀與生活反思，不構成醫療建議。</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 鄭煒達整理</span>
+    <span>願你在每一次呼吸裡，回到自己的源頭。</span>
+  </div>
+</footer>"""
+
+
+def page_html(page: dict) -> str:
+    body = (SRC / page["src"]).read_text(encoding="utf-8")
+    return f"""<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>{page['title']}</title>
+  <meta name="description" content="{page['desc']}">
+  <meta name="author" content="鄭煒達">
+  <meta name="theme-color" content="#F7F2E7">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="{page['title']}">
+  <meta property="og:description" content="{page['desc']}">
+  <link rel="icon" href="{page['base']}/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{page['base']}/assets/style.css">
+  <script src="{page['base']}/assets/app.js" defer></script>
+</head>
+<body id="top" class="{page['body_class']}">
+{header(page)}
+{body}
+{footer(page)}
+</body>
+</html>
+"""
+
+
+def main() -> None:
+    for page in PAGES:
+        source = SRC / page["src"]
+        if not source.exists():
+            raise SystemExit(f"Missing source: {source}")
+        out = ROOT / page["out"]
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(page_html(page), encoding="utf-8")
+        print(f"built {out.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()
