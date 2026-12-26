@@ -19,7 +19,7 @@
 - 第三章 虛平清靜：`chapters/03-xuping-qingjing.html`
 - 圖片提示詞總表：`image-prompts.md`
 - GitHub：<https://github.com/wei208cheng-ui/Weiterdi-tongxuan-zhenjing>
-- 部署後網址：`https://wei208cheng-ui.github.io/Weiterdi-tongxuan-zhenjing/`
+- 線上閱讀：<https://wei208cheng-ui.github.io/Weiterdi-tongxuan-zhenjing/>
 
 ## 收錄範圍
 
