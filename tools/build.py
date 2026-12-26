@@ -16,7 +16,7 @@ PAGES = [
         "out": "index.html",
         "src": "index-body.html",
         "title": "通玄真經・道原｜療癒讀本・鄭煒達整理",
-        "desc": "《通玄真經》卷一〈道原〉開篇三章：原文、白話、深讀、生活運用、修身養心與健康，並附療癒自然風格圖片提示詞。鄭煒達整理。",
+        "desc": "《通玄真經》卷一〈道原〉前六章：原文、白話、深讀、生活運用、修身養心與健康，並附療癒自然風格圖片提示詞。鄭煒達整理。",
         "base": ".",
         "body_class": "page-home",
         "home_href": "index.html",
@@ -60,6 +60,42 @@ PAGES = [
         "prompts_href": "#prompts",
         "nav": "chapters",
     },
+    {
+        "out": "chapters/04-zhenren.html",
+        "src": "chapters/04-body.html",
+        "title": "真人｜通玄真經・道原 第四章",
+        "desc": "〈道原〉第四章：聖人忘乎治人，而在乎自理；真人形神相扶，其寢不夢，覺而無憂。原文、白話、深讀與療癒圖片提示詞。",
+        "base": "..",
+        "body_class": "page-chapter",
+        "home_href": "../index.html",
+        "chapters_href": "../index.html#chapters",
+        "prompts_href": "#prompts",
+        "nav": "chapters",
+    },
+    {
+        "out": "chapters/05-kongzi-wendao.html",
+        "src": "chapters/05-body.html",
+        "title": "孔子問道｜通玄真經・道原 第五章",
+        "desc": "〈道原〉第五章：正汝形，一汝視，天和將至；形若枯木，心若死灰。原文、白話、深讀與療癒圖片提示詞。",
+        "base": "..",
+        "body_class": "page-chapter",
+        "home_href": "../index.html",
+        "chapters_href": "../index.html#chapters",
+        "prompts_href": "#prompts",
+        "nav": "chapters",
+    },
+    {
+        "out": "chapters/06-rensheng-erjing.html",
+        "src": "chapters/06-body.html",
+        "title": "人生而靜｜通玄真經・道原 第六章",
+        "desc": "〈道原〉第六章：人生而靜，天之性也；不以人易天，以恬養智，以漠合神。原文、白話、深讀與療癒圖片提示詞。",
+        "base": "..",
+        "body_class": "page-chapter",
+        "home_href": "../index.html",
+        "chapters_href": "../index.html#chapters",
+        "prompts_href": "#prompts",
+        "nav": "chapters",
+    },
 ]
 
 
@@ -89,7 +125,7 @@ def header(page: dict) -> str:
     </a>
     <nav class="nav-links" aria-label="主導覽">
       {nav_link(page['home_href'], '首頁', current=home_current)}
-      {nav_link(page['chapters_href'], '三章', current=chapters_current, extra='data-mobile-hide')}
+      {nav_link(page['chapters_href'], '章節', current=chapters_current, extra='data-mobile-hide')}
       {nav_link(page['prompts_href'], '圖片提示詞')}
       <a class="nav-github" href="{GITHUB}" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
@@ -111,7 +147,7 @@ def footer(page: dict) -> str:
       <h3>閱讀</h3>
       <div class="footer-links">
         <a href="{page['home_href']}">首頁</a>
-        <a href="{page['chapters_href']}">三章目錄</a>
+        <a href="{page['chapters_href']}">章節目錄</a>
         <a href="{page['prompts_href']}">圖片提示詞</a>
         <a href="{GITHUB}" target="_blank" rel="noopener noreferrer">GitHub 專案</a>
       </div>

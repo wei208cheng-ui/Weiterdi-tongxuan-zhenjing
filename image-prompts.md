@@ -3,7 +3,7 @@
 風格：療癒、自然、健康色彩。  
 整理：鄭煒達
 
-網站：[首頁](index.html)｜[第一章 有物混成](chapters/01-youwu-huncheng.html)｜[第二章 大丈夫](chapters/02-dazhangfu.html)｜[第三章 虛平清靜](chapters/03-xuping-qingjing.html)
+網站：[首頁](index.html)｜[第一章 有物混成](chapters/01-youwu-huncheng.html)｜[第二章 大丈夫](chapters/02-dazhangfu.html)｜[第三章 虛平清靜](chapters/03-xuping-qingjing.html)｜[第四章 真人](chapters/04-zhenren.html)｜[第五章 孔子問道](chapters/05-kongzi-wendao.html)｜[第六章 人生而靜](chapters/06-rensheng-erjing.html)
 
 ---
 
@@ -14,6 +14,7 @@
 - **構圖**：大量留白，主體不塞滿畫面；山、水、霧、樹、陶器是常用意象。
 - **質地**：水彩、柔和水墨、宣紙紋理、細緻紙粒。
 - **避免**：霓虹色、高飽和、強烈對比、黑暗恐怖、擁擠城市、文字、水印、扭曲的身體或地形。
+- **夜間場景**：深青綠、月光、暖燈，保持安靜而不恐怖；第四章即以夜色為例。
 
 ### 共用提示詞前綴（英文）
 
@@ -159,6 +160,150 @@ Close-up of a shallow cream ceramic bowl filled with still water on weathered wo
 
 ```text
 霓虹色、螢光色、高飽和、強烈對比、文字、水印、人物、手、塑膠感、牛排、食物、過度銳化。
+```
+
+---
+
+## 第四章｜真人
+
+### 1. 主視覺「月下空亭」（16:9）
+
+用途：章節主視覺。夜色要深，但不要恐怖；月光要柔，燈要小。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩夜景，群山環抱，一輪淡金色滿月高懸，山脊上有一座小空亭，亭中亮著一盞微弱暖燈，一個極小的身影靜坐，薄霧在山谷間流動，松樹與苔石，宣紙紋理，深青綠、霧藍、米白與暖金光，寧靜、自然、健康色彩，大量留白，電影感寬幅構圖，無文字、無水印。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor night landscape, a pale-gold full moon above layered mountains, a small empty pavilion on a ridge with a tiny warm lamp, a very small seated figure inside, mist flowing through the valley, pine trees and mossy stones, rice-paper texture, deep teal, mist blue, cream and warm golden light, serene, natural, healthy colors, generous negative space, cinematic wide composition, no text, no watermark.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、恐怖感、鬼魅、擁擠、城市、文字、水印、巨大的人物、扭曲的建築、過度銳化、HDR。
+```
+
+### 2. 章節意象「夜眠」（4:5）
+
+用途：社群金句卡底圖、章節內頁插圖。對應「其寢不夢，覺而無憂」。
+
+**中文提示詞**
+
+```text
+夜色中的簡素房間，一扇透入月光的紙窗，一張鋪著米白亞麻的低床，床邊小几上放著一只茶杯與一盞小燈，窗外是淡淡的竹影，宣紙紋理，深青、米白與暖金色，侘寂、寧靜、療癒、自然、健康色彩，直幅構圖上方留白，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+A simple quiet room at night, moonlight entering through a paper window, a low bed with cream linen, a small side table with a tea cup and a tiny lamp, faint bamboo shadows outside, rice-paper texture, deep teal, cream and warm golden light, wabi-sabi, serene, healing, natural, healthy colors, vertical composition with calm negative space at the top, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、恐怖感、雜亂、現代電子產品、文字、水印、人物、扭曲的家具、過度銳化。
+```
+
+---
+
+## 第五章｜孔子問道
+
+### 1. 主視覺「竹林問道」（16:9）
+
+用途：章節主視覺。讓兩個人在竹林中很小，霧與竹葉佔多數。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩風景，晨霧中的竹林，一位長者與一位年輕尋道者隔著矮石桌對坐，人物極小，竹葉與霧氣佔畫面大部分，柔和晨光從竹梢灑下，青苔石階，宣紙紋理，鼠尾草綠、米白、霧藍與暖金光，寧靜、自然、健康色彩，大量留白，電影感寬幅構圖，無文字、無水印。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor landscape, a misty bamboo grove at dawn, an elder and a young seeker sitting across from each other at a low stone table, the figures very small, bamboo leaves and mist filling most of the frame, soft morning light through the bamboo tops, mossy stone steps, rice-paper texture, sage green, cream, mist blue and warm golden light, serene, natural, healthy colors, generous negative space, cinematic wide composition, no text, no watermark.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、擁擠、城市、文字、水印、巨大的人物、清晰臉部、扭曲的手、過度銳化、HDR。
+```
+
+### 2. 章節意象「新生之犢」（4:5）
+
+用途：社群金句卡底圖、章節內頁插圖。對應「瞳子，若新生之犢」。
+
+**中文提示詞**
+
+```text
+一頭初生的小牛犢站在柔軟的綠色草地上，眼神清澈，周圍是細小的野花，晨光柔和，遠處是淡淡竹林與薄霧，宣紙紋理，鼠尾草綠、米白與暖金光，療癒、自然、健康色彩，直幅構圖上方留白，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+A newborn calf standing in a soft green meadow, clear gentle eyes, tiny wildflowers around it, soft morning light, distant bamboo grove and mist, rice-paper texture, sage green, cream and warm golden light, healing, natural, healthy colors, vertical composition with calm negative space at the top, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、黑暗、文字、水印、人物、怪異的動物、多餘的腿、塑膠感、過度銳化。
+```
+
+---
+
+## 第六章｜人生而靜
+
+### 1. 主視覺「一滴水」（16:9）
+
+用途：章節主視覺。對應「人生而靜」與「感物而動」。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩風景，清晨安靜的池塘，一滴水落入水面，泛起同心漣漪，水面映著淡金色晨光與遠山，岸邊有蘆葦與青苔石，薄霧，宣紙紋理，鼠尾草綠、霧藍、米白與暖金光，極簡，大量留白，寧靜、自然、健康色彩，電影感寬幅構圖，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor landscape, a still pond at dawn, a single drop of water falling onto the surface, concentric ripples spreading, reflections of pale golden morning light and distant mountains, reeds and mossy stones on the bank, soft mist, rice-paper texture, sage green, mist blue, cream and warm golden light, minimalist, generous negative space, serene, natural, healthy colors, cinematic wide composition, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、暴風雨、擁擠、城市、文字、水印、人物、扭曲的倒影、過度銳化、HDR。
+```
+
+### 2. 章節意象「守中」（4:5）
+
+用途：社群金句卡底圖、章節內頁插圖。對應「多聞數窮，不如守中」。
+
+**中文提示詞**
+
+```text
+窗邊一張低矮木桌，桌上有一只素白茶杯與一枝細枝，窗外是淡霧中的竹林與遠山，晨光斜照，宣紙紋理，鼠尾草綠、米白與暖金光，侘寂、寧靜、療癒、自然、健康色彩，直幅構圖上方留白，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+A low wooden table by a window, a plain white tea cup and a single thin branch on it, misty bamboo grove and distant mountains outside, morning sunlight falling diagonally, rice-paper texture, sage green, cream and warm golden light, wabi-sabi, serene, healing, natural, healthy colors, vertical composition with calm negative space at the top, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、雜亂、城市、文字、水印、人物、現代電子產品、過度銳化。
 ```
 
 ---

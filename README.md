@@ -7,7 +7,11 @@
 | --- | --- |
 | ![首頁預覽](docs/preview-home.jpg) | ![章節預覽](docs/preview-chapter.jpg) |
 
-一個以《通玄真經》卷一〈道原〉開篇三段為材料的靜態閱讀網站。每一章都有：
+### 六章目錄
+
+![六章目錄](docs/preview-chapters.jpg)
+
+一個以《通玄真經》卷一〈道原〉前六章為材料的靜態閱讀網站。每一章都有：
 
 **原文 → 白話 → 字詞小注 → 深讀 → 生活運用 → 修身 → 養心 → 健康 → 圖片提示詞 → 金句**
 
@@ -17,13 +21,16 @@
 - 第一章 有物混成：`chapters/01-youwu-huncheng.html`
 - 第二章 大丈夫：`chapters/02-dazhangfu.html`
 - 第三章 虛平清靜：`chapters/03-xuping-qingjing.html`
+- 第四章 真人：`chapters/04-zhenren.html`
+- 第五章 孔子問道：`chapters/05-kongzi-wendao.html`
+- 第六章 人生而靜：`chapters/06-rensheng-erjing.html`
 - 圖片提示詞總表：`image-prompts.md`
 - GitHub：<https://github.com/wei208cheng-ui/Weiterdi-tongxuan-zhenjing>
 - 線上閱讀：<https://wei208cheng-ui.github.io/Weiterdi-tongxuan-zhenjing/>
 
 ## 收錄範圍
 
-依所提供〈道原〉開篇三段整理為三章；〈道原〉全篇尚有其餘段落，後續可循同一格式續編。網站主視覺為本地原創 SVG，章節中的圖片提示詞則供讀者用於圖像生成工具。
+前三章依所提供〈道原〉開篇三段整理；第四至第六章依維基文庫《文子・卷一》整理，並參四部叢刊本。卷一目前錄至第六章，〈道原〉第七至第十章與後續各卷可續編。網站主視覺為本地原創 SVG，章節中的圖片提示詞則供讀者用於圖像生成工具。
 
 ## 本機預覽
 
@@ -69,18 +76,24 @@ tongxuan-zhenjing/
 ├── chapters/
 │   ├── 01-youwu-huncheng.html
 │   ├── 02-dazhangfu.html
-│   └── 03-xuping-qingjing.html
+│   ├── 03-xuping-qingjing.html
+│   ├── 04-zhenren.html
+│   ├── 05-kongzi-wendao.html
+│   └── 06-rensheng-erjing.html
 ├── assets/
 │   ├── style.css
 │   ├── app.js
 │   ├── art-01.svg
 │   ├── art-02.svg
 │   ├── art-03.svg
+│   ├── art-04.svg
+│   ├── art-05.svg
+│   ├── art-06.svg
 │   └── favicon.svg
-├── docs/                   # 首頁與章節預覽圖
+├── docs/                   # 首頁、章節與六章目錄預覽圖
 ├── src/                    # 頁面內容原稿（由 build.py 嵌入共用頁首頁尾）
 ├── tools/build.py          # 產生根目錄靜態頁
-├── image-prompts.md        # 六組圖片提示詞總表
+├── image-prompts.md        # 十二組圖片提示詞總表
 ├── README.md
 └── .github/workflows/pages.yml
 ```
@@ -105,9 +118,11 @@ python3 tools/build.py
 
 ## 文本與版本說明
 
-- 底本：讀者提供的〈道原〉開篇三段，標點與異體字略作整理。
-- 通行本可參：<https://zh.wikisource.org/wiki/通玄真經>
+- 底本：前三章依讀者提供的〈道原〉開篇三段；第四至第六章依維基文庫《文子・卷一》，並參《通玄真經》四部叢刊本。標點與異體字略作整理。
+- 通行本可參：<https://zh.wikisource.org/wiki/文子/卷一>、<https://zh.wikisource.org/wiki/通玄真經>
 - 已標注的異文包括：「表之不盈一握」通行本多作「卷之不盈一握」；「照見天下」通行本或作「照明天下」；「反者道之常」的「反」通「返」，亦有循環反覆之義。
+- 新增章節的異文：「形究而神杜」從四部叢刊本及朱弁注，維基文庫作「神壯」；「內不夫情」從他本作「內不失情」；「性之害也」或作「性之欲也」；「即乎無垠」或作「即乎無門」。
+- 第四章「有道則隱，無道則見」與《論語》常見的「有道則見，無道則隱」相反，非誤植。
 - 〈道原〉中「虹霓不見」「獸胎不殰」等，屬於古代天人相應與祥異敘事；本網站作象徵性閱讀，不主張字面上的超自然因果。
 
 ## 授權與免責
@@ -118,4 +133,4 @@ python3 tools/build.py
 
 ---
 
-願這三章，像三杯溫水，不急，卻能慢慢解渴。
+願這六章，像六杯溫水，不急，卻能慢慢解渴。
