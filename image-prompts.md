@@ -1,9 +1,9 @@
-# 《通玄真經・道原》圖片提示詞總表
+# 《通玄真經》圖片提示詞總表
 
 風格：療癒、自然、健康色彩。  
 整理：鄭煒達
 
-網站：[首頁](index.html)｜[第一章 有物混成](chapters/01-youwu-huncheng.html)｜[第二章 大丈夫](chapters/02-dazhangfu.html)｜[第三章 虛平清靜](chapters/03-xuping-qingjing.html)｜[第四章 真人](chapters/04-zhenren.html)｜[第五章 孔子問道](chapters/05-kongzi-wendao.html)｜[第六章 人生而靜](chapters/06-rensheng-erjing.html)｜[第七章 遺物反己](chapters/07-yiwu-fanji.html)｜[第八章 水為道](chapters/08-shui-weidao.html)｜[第九章 柔弱以靜](chapters/09-rouruo-yijing.html)｜[第十章 機械之心](chapters/10-jixie-zhixin.html)
+網站：[首頁](index.html)｜[第一章 有物混成](chapters/01-youwu-huncheng.html)｜[第二章 大丈夫](chapters/02-dazhangfu.html)｜[第三章 虛平清靜](chapters/03-xuping-qingjing.html)｜[第四章 真人](chapters/04-zhenren.html)｜[第五章 孔子問道](chapters/05-kongzi-wendao.html)｜[第六章 人生而靜](chapters/06-rensheng-erjing.html)｜[第七章 遺物反己](chapters/07-yiwu-fanji.html)｜[第八章 水為道](chapters/08-shui-weidao.html)｜[第九章 柔弱以靜](chapters/09-rouruo-yijing.html)｜[第十章 機械之心](chapters/10-jixie-zhixin.html)｜[卷二 精誠](jingcheng/index.html)｜[卷二第一章 天致其高](jingcheng/01-tianzhi-qigao.html)｜[卷二第二章 神明](jingcheng/02-shenming.html)｜[卷二第三章 全性保真](jingcheng/03-quanxing-baozhen.html)｜[卷二第四章 若鏡](jingcheng/04-ruojing.html)
 
 ---
 
@@ -496,6 +496,200 @@ A piece of uncarved wood resting on a simple wooden table, visible grain, an old
 
 ```text
 霓虹色、螢光色、高飽和、強烈對比、雜亂、現代機械、文字、水印、人物、塑膠感、過度銳化。
+```
+
+---
+
+## 卷二 精誠
+
+## 卷二第一章｜天致其高
+
+### 1. 主視覺「日月同天」（16:9）
+
+用途：章節主視覺。對應「天致其高，地致其厚」。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩山水，清晨的天空中日月並見，星星尚未散去，遠山層疊，天地倒映在安靜水面，晨霧輕輕，宣紙紋理，鼠尾草綠、霧藍、米白與暖金光，大量留白，寧靜、自然、健康色彩，電影感寬幅構圖，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor landscape, sun and moon together in a dawn sky, stars still visible, layered distant mountains, earth and sky reflected in calm water, light morning mist, rice-paper texture, sage green, mist blue, cream and warm golden light, generous negative space, serene, natural, healthy colors, cinematic wide composition, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、黑夜、暴風雨、雜亂、文字、水印、人物、過度銳化、HDR。
+```
+
+### 2. 章節意象「藏精」（4:5）
+
+用途：社群金句卡底圖。對應「藏精於內，棲神於心」。
+
+**中文提示詞**
+
+```text
+一間簡單的木屋內，一盞小燈，一張木桌，一杯清茶，窗外是清晨的山與霧，光線柔和，沒有多餘物件，宣紙紋理，鼠尾草綠、米白與暖金光，侘寂、寧靜、療癒、自然、健康色彩，直幅構圖上方留白，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+A simple wooden room, a small lamp, a wooden table, a cup of tea, morning mountains and mist outside the window, soft light, minimal objects, rice-paper texture, sage green, cream and warm golden light, wabi-sabi, serene, healing, natural, healthy colors, vertical composition with calm negative space at the top, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、雜亂、現代科技、文字、水印、人物、塑膠感、過度銳化。
+```
+
+---
+
+## 卷二第二章｜神明
+
+### 1. 主視覺「四時流轉」（16:9）
+
+用途：章節主視覺。對應「天設日月，列星辰，張四時，調陰陽」。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩長卷，畫面由左到右呈現春夏秋冬：嫩芽、綠蔭、金稻、薄雪，天空有太陽、月亮與淡淡的星辰，遠山連綿，雲氣流動，宣紙紋理，鼠尾草綠、霧藍、米白、暖金與淡赭，大量留白，寧靜、自然、健康色彩，電影感寬幅構圖，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor scroll, the four seasons shown from left to right: spring sprouts, summer shade, golden rice, light snow, sun, moon and faint stars in the sky, continuous distant mountains, flowing clouds, rice-paper texture, sage green, mist blue, cream, warm golden and pale ochre, generous negative space, serene, natural, healthy colors, cinematic wide composition, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、暴風雨、末日、雜亂、文字、水印、人物、過度銳化、HDR。
+```
+
+### 2. 章節意象「看不見的滋養」（4:5）
+
+用途：社群金句卡底圖。對應「莫見其所養而萬物長」。
+
+**中文提示詞**
+
+```text
+清晨的稻田，薄霧未散，露珠在葉尖發光，遠處有淡霧青山，天空是奶油色與淡青，沒有太陽，只有柔和的天光，宣紙紋理，鼠尾草綠、米白與淡金光，寧靜、自然、健康色彩，直幅構圖上方大量留白，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+Morning rice field, mist not yet lifted, dew glowing on leaf tips, pale misty green mountains in the distance, cream and soft teal sky, no sun, only gentle ambient light, rice-paper texture, sage green, cream and pale golden light, serene, natural, healthy colors, vertical composition with generous calm negative space at the top, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、人工燈光、雜亂、文字、水印、人物、過度銳化、HDR。
+```
+
+---
+
+## 卷二第三章｜全性保真
+
+### 1. 主視覺「林間與鹿」（16:9）
+
+用途：章節主視覺。對應「全性保真，不虧其身」。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩風景，清晨的森林邊緣，一隻鹿安靜站在薄霧中，周圍是蕨類、野花與青苔，遠處有柔和的山影，光從樹梢斜落，宣紙紋理，鼠尾草綠、霧藍、米白與暖金光，大量留白，寧靜、自然、健康色彩，電影感寬幅構圖，無文字、無水印。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor landscape, the edge of a forest at dawn, a deer standing quietly in light mist, ferns, wildflowers and moss around, soft distant mountains, light slanting through treetops, rice-paper texture, sage green, mist blue, cream and warm golden light, generous negative space, serene, natural, healthy colors, cinematic wide composition, no text, no watermark.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、獵人、血、暴風雨、雜亂、文字、水印、人物、過度銳化、HDR。
+```
+
+### 2. 章節意象「不言之教」（4:5）
+
+用途：社群金句卡底圖。對應「聖人在上，懷道而不言」。
+
+**中文提示詞**
+
+```text
+一位穿米白寬鬆衣裳的長者坐在樹下，身邊有一本舊書與一杯茶，不說話，只是安靜坐著，遠處有幾個極小的人影在田間工作，晨霧與暖光，宣紙紋理，鼠尾草綠、米白與暖金光，寧靜、自然、健康色彩，直幅構圖上方留白，無文字、無水印。
+```
+
+**English prompt**
+
+```text
+An elder in loose cream linen sitting under a tree, an old book and a cup of tea beside them, not speaking, simply sitting quietly, a few tiny figures working in a field far away, morning mist and warm light, rice-paper texture, sage green, cream and warm golden light, serene, natural, healthy colors, vertical composition with calm negative space at the top, no text, no watermark.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、文字、水印、清晰正臉、擁擠、城市、塑膠感、過度銳化。
+```
+
+---
+
+## 卷二第四章｜若鏡
+
+### 1. 主視覺「靜水如鏡」（16:9）
+
+用途：章節主視覺。對應「聖人若鏡，不將不迎，應而不藏」。
+
+**中文提示詞**
+
+```text
+療癒系水墨與水彩風景，一池完全沒有風的靜水，水面如鏡，倒映遠山、浮雲與一輪柔和的太陽，岸邊有幾塊青苔石與蘆葦，宣紙紋理，鼠尾草綠、霧藍、米白與暖金光，大量留白，寧靜、自然、健康色彩，電影感寬幅構圖，無文字、無水印、無人物。
+```
+
+**English prompt**
+
+```text
+Healing Chinese ink-wash and watercolor landscape, a completely windless pond, water like a mirror, reflecting distant mountains, drifting clouds and a soft sun, mossy stones and reeds along the bank, rice-paper texture, sage green, mist blue, cream and warm golden light, generous negative space, serene, natural, healthy colors, cinematic wide composition, no text, no watermark, no people.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、風、波浪、雨、雜亂、文字、水印、人物、過度銳化、HDR。
+```
+
+### 2. 章節意象「大通」（4:5）
+
+用途：社群金句卡底圖。對應「通於大和者，闇若醇醉而甘臥以游其中」。
+
+**中文提示詞**
+
+```text
+一個穿米白寬鬆衣裳的人躺在柔軟的草地上，閉著眼睛，神情安詳，周圍是野花、青苔與淡淡的晨霧，光線柔和，宣紙紋理，鼠尾草綠、米白與暖金光，療癒、自然、健康色彩，直幅構圖上方留白，無文字、無水印。
+```
+
+**English prompt**
+
+```text
+A person in loose cream linen lying on soft grass, eyes closed, peaceful expression, wildflowers, moss and light morning mist around, soft light, rice-paper texture, sage green, cream and warm golden light, healing, natural, healthy colors, vertical composition with calm negative space at the top, no text, no watermark.
+```
+
+**負面提示**
+
+```text
+霓虹色、螢光色、高飽和、強烈對比、文字、水印、清晰正臉、雜亂、城市、塑膠感、過度銳化。
 ```
 
 ---

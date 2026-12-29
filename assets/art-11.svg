@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">精誠意象：日月同天與靜水</title>
+  <desc id="desc">清晨的天空中日月並見，星星尚未散去，遠山與天地倒映在安靜的水面，萬物自然。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBF6E8"/>
+      <stop offset="48%" stop-color="#F1EEDD"/>
+      <stop offset="100%" stop-color="#D6E4D9"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F5D8A6" stop-opacity=".8"/><stop offset="55%" stop-color="#F1D3A0" stop-opacity=".2"/><stop offset="100%" stop-color="#F1D3A0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F4F0DD" stop-opacity=".7"/><stop offset="55%" stop-color="#E9E6D2" stop-opacity=".18"/><stop offset="100%" stop-color="#E9E6D2" stop-opacity="0"/></radialGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6DEB2"/><stop offset="100%" stop-color="#E1AE70"/></linearGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFDF4"/><stop offset="100%" stop-color="#E9E2C7"/></linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C5D8C5"/><stop offset="100%" stop-color="#DEE9DB"/></linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A8C1A3"/><stop offset="100%" stop-color="#90AB8B"/></linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D7E7E1"/><stop offset="55%" stop-color="#B8D3CB"/><stop offset="100%" stop-color="#779D94"/></linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+    <filter id="paper" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".82" numOctaves="3" seed="40" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer></filter>
+    <clipPath id="frame"><rect width="1200" height="900"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="900" fill="url(#sky)"/>
+    <circle cx="880" cy="220" r="330" fill="url(#sunGlow)"/>
+    <circle cx="880" cy="220" r="86" fill="url(#sun)" opacity=".85"/>
+    <circle cx="300" cy="190" r="240" fill="url(#moonGlow)"/>
+    <circle cx="300" cy="190" r="70" fill="url(#moon)" opacity=".92"/>
+    <g fill="#F8ECC8">
+      <circle cx="150" cy="100" r="2" opacity=".5"/><circle cx="220" cy="310" r="1.5" opacity=".35"/><circle cx="420" cy="120" r="1.8" opacity=".45"/>
+      <circle cx="520" cy="210" r="1.4" opacity=".35"/><circle cx="650" cy="100" r="2" opacity=".42"/><circle cx="760" cy="300" r="1.3" opacity=".3"/>
+      <circle cx="1040" cy="110" r="1.6" opacity=".4"/><circle cx="1110" cy="280" r="1.2" opacity=".3"/><circle cx="980" cy="340" r="1.3" opacity=".28"/>
+    </g>
+    <g fill="#FFFDF5" opacity=".34" filter="url(#soft)"><ellipse cx="360" cy="300" rx="250" ry="18"/><ellipse cx="720" cy="370" rx="280" ry="16"/></g>
+    <path d="M-40 500 C118 448 220 482 334 438 C446 394 538 474 652 432 C762 392 866 470 976 430 C1072 394 1152 448 1240 416 L1240 560 L-40 560 Z" fill="url(#far)" opacity=".72"/>
+    <path d="M-40 540 C128 506 280 538 440 506 C604 474 742 542 900 508 C1042 478 1152 512 1240 488 L1240 574 L-40 574 Z" fill="url(#mid)" opacity=".62"/>
+    <ellipse cx="600" cy="548" rx="580" ry="30" fill="#FFFDF6" opacity=".38" filter="url(#soft)"/>
+    <!-- water -->
+    <path d="M-20 560 C180 544 360 570 540 556 C720 542 900 570 1080 554 C1150 548 1200 554 1220 550 L1220 900 L-20 900 Z" fill="url(#water)"/>
+    <g stroke="#F8FBF7" fill="none" stroke-linecap="round" opacity=".24">
+      <path d="M70 640 C230 632 360 642 520 634" stroke-width="3"/><path d="M520 712 C680 704 820 714 980 704" stroke-width="2.8"/>
+      <path d="M150 792 C320 782 470 794 640 784" stroke-width="2.4"/><path d="M760 842 C860 834 960 844 1060 836" stroke-width="2.2"/>
+    </g>
+    <!-- faint sun/moon reflection -->
+    <g filter="url(#soft)" opacity=".28">
+      <ellipse cx="880" cy="650" rx="120" ry="45" fill="#F2D4A0"/>
+      <ellipse cx="300" cy="650" rx="75" ry="35" fill="#F7F2DE"/>
+    </g>
+    <!-- distant bank -->
+    <path d="M-40 560 C112 548 240 566 380 552 C540 536 690 566 850 550 C1000 536 1120 558 1240 544 L1240 566 L-40 566 Z" fill="#92AF90" opacity=".78"/>
+    <g stroke="#5B7A5B" stroke-width="2" stroke-linecap="round" opacity=".35">
+      <path d="M110 560 C108 532 114 514 124 500"/><path d="M134 562 C136 538 146 522 158 512"/>
+      <path d="M1040 554 C1038 528 1044 510 1054 496"/><path d="M1064 558 C1066 536 1076 520 1088 510"/>
+    </g>
+    <!-- foreground calm shore -->
+    <path d="M-40 832 C140 800 270 836 420 812 C580 786 716 842 870 812 C1010 786 1126 826 1240 798 L1240 920 L-40 920 Z" fill="#56735B" opacity=".86"/>
+    <g fill="#F7F2E4" opacity=".75"><circle cx="200" cy="822" r="3"/><circle cx="1010" cy="818" r="3"/><circle cx="1040" cy="840" r="2.2"/><circle cx="420" cy="842" r="2.2"/></g>
+    <g stroke="#3F5A45" stroke-width="3" stroke-linecap="round" opacity=".35">
+      <path d="M120 900 C118 856 126 830 140 810"/><path d="M142 900 C144 866 154 844 170 830"/>
+      <path d="M940 900 C938 862 946 838 958 820"/><path d="M962 900 C964 872 974 850 990 838"/>
+    </g>
+    <rect width="1200" height="900" filter="url(#paper)" opacity=".1" style="mix-blend-mode:multiply"/>
+  </g>
+</svg>
