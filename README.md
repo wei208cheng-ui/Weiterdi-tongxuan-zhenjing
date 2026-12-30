@@ -37,13 +37,17 @@
 - 卷二第二章 神明：`jingcheng/02-shenming.html`
 - 卷二第三章 全性保真：`jingcheng/03-quanxing-baozhen.html`
 - 卷二第四章 若鏡：`jingcheng/04-ruojing.html`
+- 卷二第五章 黃帝之治：`jingcheng/05-huangdi-zhizhi.html`
+- 卷二第六章 道散為德：`jingcheng/06-daosan-weide.html`
+- 卷二第七章 神越言華：`jingcheng/07-shenyue-yanhua.html`
+- 卷二第八章 聖人之游：`jingcheng/08-shengren-zhiyou.html`
 - 圖片提示詞總表：`image-prompts.md`
 - GitHub：<https://github.com/wei208cheng-ui/Weiterdi-tongxuan-zhenjing>
 - 線上閱讀：<https://wei208cheng-ui.github.io/Weiterdi-tongxuan-zhenjing/>
 
 ## 收錄範圍
 
-前三章依所提供〈道原〉開篇三段整理；第四至第十章依維基文庫《文子・卷一》整理，並參四部叢刊本。卷一〈道原〉十章，至此完結；卷二〈精誠〉依維基文庫《文子・卷二》整理，目前連載第一至第四章。網站主視覺為本地原創 SVG，章節中的圖片提示詞則供讀者用於圖像生成工具。
+前三章依所提供〈道原〉開篇三段整理；第四至第十章依維基文庫《文子・卷一》整理，並參四部叢刊本。卷一〈道原〉十章，至此完結；卷二〈精誠〉依維基文庫《文子・卷二》整理，目前連載第一至第八章。網站主視覺為本地原創 SVG，章節中的圖片提示詞則供讀者用於圖像生成工具。
 
 ## 本機預覽
 
@@ -102,7 +106,11 @@ tongxuan-zhenjing/
 │   ├── 01-tianzhi-qigao.html
 │   ├── 02-shenming.html
 │   ├── 03-quanxing-baozhen.html
-│   └── 04-ruojing.html
+│   ├── 04-ruojing.html
+│   ├── 05-huangdi-zhizhi.html
+│   ├── 06-daosan-weide.html
+│   ├── 07-shenyue-yanhua.html
+│   └── 08-shengren-zhiyou.html
 ├── assets/
 │   ├── style.css
 │   ├── app.js
@@ -121,7 +129,7 @@ tongxuan-zhenjing/
 ├── docs/                   # 首頁、章節、卷一與卷二目錄預覽圖
 ├── src/                    # 頁面內容原稿（由 build.py 嵌入共用頁首頁尾）
 ├── tools/build.py          # 產生根目錄靜態頁
-├── image-prompts.md        # 二十八組圖片提示詞總表
+├── image-prompts.md        # 三十六組圖片提示詞總表
 ├── README.md
 └── .github/workflows/pages.yml
 ```
@@ -152,6 +160,7 @@ python3 tools/build.py
 - 新增章節的異文：「形究而神杜」從四部叢刊本及朱弁注，維基文庫作「神壯」；「內不夫情」從他本作「內不失情」；「性之害也」或作「性之欲也」；「即乎無垠」或作「即乎無門」；「神德不全於身者，不知何遠之能懷」從朱弁注本，維基文庫作「能壞」。
 - 第七章「虛無恬愉者，萬物之祖也」依通行本補足維基文庫脫文；第十章「古者民童蒙」一段，維基文庫重出於前章，今依十段本收於卷末。
 - 卷二第一章「仰上之德，象主之旨」「精誠弗至」從通行本，維基文庫作「仰上之象，主之旨」「精誠弗包」；第二章「國之殂亡」或作「沮亡」；第四章「若圍之與革」一本作「若韋之與革」。
+- 卷二第五章「調日月之行」或作「理日月之行」；「自養」從通行本，維基文庫作「罔養」；「要繆」或作「要妙」。第六章「無事之際」或作「無事之業」。第八章「大無」或作「太無」；「矯世俗」或作「矯世」；「命自有外」或作「命有在外」。
 - 卷二第二章景星、黃龍、鳳凰、醴泉、日月薄蝕、冬雷夏霜等，屬古代祥瑞與災異語彙，本站作象徵性閱讀，不主張字面的超自然因果。
 - 第四章「有道則隱，無道則見」與《論語》常見的「有道則見，無道則隱」相反，非誤植。
 - 〈道原〉中「虹霓不見」「獸胎不殰」等，屬於古代天人相應與祥異敘事；本網站作象徵性閱讀，不主張字面上的超自然因果。
